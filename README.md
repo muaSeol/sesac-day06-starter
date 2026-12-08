@@ -9,7 +9,6 @@
 | 함께 따라 하기 실습 | `day06_01_prompt.ipynb` | 프롬프트 구조, few-shot, CoT로 요청을 바꿔 보내고 결과를 비교합니다(먼저 엽니다) |
 | 함께 따라 하기 실습 | `day06_02_structured.ipynb` | 스키마 기초를 익히고, 구조화 출력으로 리뷰 감정 분석과 측면별 감정 분석을 합니다 |
 | 함께 따라 하기 실습 | `day06_03_jev.ipynb` | Jev의 예 아니오 질문과 선택지 질문을 익히고, 채용공고 10건을 한꺼번에 추출하고 선별합니다. 결과는 `outputs/`에 저장됩니다 |
-| 읽기 | `day06_04_practice_cases.ipynb` | 오늘 배운 기법을 현업의 일에 조합하는 사례입니다(코드 없음) |
 | 부록(선택) | `day06_05_appendix_models.ipynb` | Timely Router로 GPT, Gemini 모델을 부르고 그림을 넣어 봅니다 |
 | 과제형 실습 | `day06_hw_basic.ipynb` | 기초 과제: 학교 문의 글로 오늘 배운 기본 사용법을 하나씩 써 봅니다 |
 | 과제형 실습 | `day06_hw_advanced.ipynb` | 응용 과제: 선크림 리뷰를 중첩 스키마로 측면별 감정 분석하고 Jev 재구매 확률과 함께 봅니다. 결과는 `outputs/`에 저장됩니다 |
